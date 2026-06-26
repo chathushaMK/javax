@@ -31,6 +31,8 @@ const stringUtils = {
 // 5. Simple todo list
 let todos = [];
 
+
+
 function addTodo(task) {
   todos.push({ id: todos.length + 1, task, completed: false });
   return `Added: ${task}`;
